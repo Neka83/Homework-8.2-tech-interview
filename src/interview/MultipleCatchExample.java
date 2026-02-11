@@ -6,9 +6,9 @@ public class MultipleCatchExample {
 
         try {
             String text = null;
-            System.out.println(text.length()); // вызовет NullPointerException
+            System.out.println(text.length());
 
-            int result = 10 / 0; // вызовет ArithmeticException
+            int result = 10 / 0;
 
         } catch (NullPointerException | ArithmeticException e) {
             System.out.println("Произошло исключение: " + e.getClass().getSimpleName());
